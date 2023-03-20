@@ -8,7 +8,7 @@
    * Neste software será possível realizar uma pré consulta com dados dos animais, sintomas aparentes do mesmo, agendar consultas, remarcar consultas. Assim, o veterinário poderá ter uma visão geral do quadro do animal, podendo diagnosticá-lo e tratá-lo da melhor maneira possível.
 
 4. Identifique os clientes, usuários e demais envolvidos/impactados com o produto: 
-  * Clientes (donos dos animais de estimação), secretário/a, veterinários e dono da clínica (administrador do sistema).
+   * Clientes (donos dos animais de estimação), secretário/a, veterinários e dono da clínica (administrador do sistema).
 
 5. Identifique os principais critérios de qualidade para o produto: 
 
