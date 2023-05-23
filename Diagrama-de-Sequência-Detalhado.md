@@ -1,1 +1,1 @@
-![Diagrama de Sequência - Marcar Consulta](https://github.com/tinemyumi/Desenvolvimento-de-Sistemas/assets/112523621/76e348aa-f9ca-4ea3-810e-24422d432fe8)
+![Diagrama de Sequência - Marcar Consulta](https://github.com/tinemyumi/Desenvolvimento-de-Sistemas/assets/112523621/30f1f833-3807-4dc3-974e-e4bc30c0e7bc)
